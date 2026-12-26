@@ -1,0 +1,86 @@
+name: Update Public PRs
+
+on:
+  schedule:
+    - cron: '0 2 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-readme:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Fetch public open-source PRs and update README
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const fs = require('fs');
+            const username = 'luoluomo';
+
+            const res = await github.rest.search.issuesAndPullRequests({
+              q: `author:${username} is:pr is:public -user:${username}`,
+              sort: 'created',
+              order: 'desc',
+              per_page: 20,
+            });
+
+            const items = res.data.items.filter((pr) => pr.state === 'open' || Boolean(pr.pull_request?.merged_at));
+            if (items.length === 0) {
+              core.info('No public PRs found; skipping update.');
+              return;
+            }
+
+            const escapeCell = (str) =>
+              String(str || '')
+                .replace(/\|/g, '\\|')
+                .replace(/`/g, "'")
+                .replace(/\r?\n/g, ' ')
+                .trim();
+
+            const rows = items.map((pr) => {
+              const repoFullName = pr.repository_url.replace('https://api.github.com/repos/', '');
+              const repoUrl = `https://github.com/${repoFullName}`;
+              const status = pr.pull_request?.merged_at ? 'MERGED' : 'OPEN';
+              const title = escapeCell(pr.title);
+              return `| [${repoFullName}](${repoUrl}) | [#${pr.number}](${pr.html_url}) | \`${title}\` | \`${status}\` |`;
+            });
+
+            const table = [
+              '| 项目 | PR | 内容 | 状态 |',
+              '| :--- | :---: | :--- | :---: |',
+              ...rows,
+            ].join('\n');
+
+            const startMarker = '<!-- PR-LIST:START -->';
+            const endMarker = '<!-- PR-LIST:END -->';
+            const readmePath = 'README.md';
+            const content = fs.readFileSync(readmePath, 'utf8');
+            const pattern = new RegExp(`${startMarker}[\\s\\S]*?${endMarker}`);
+
+            if (!pattern.test(content)) {
+              core.setFailed('PR-LIST markers not found in README.md');
+              return;
+            }
+
+            const updated = content.replace(pattern, `${startMarker}\n${table}\n${endMarker}`);
+            if (updated !== content) {
+              fs.writeFileSync(readmePath, updated, 'utf8');
+              core.info('README.md updated with latest public PRs.');
+            } else {
+              core.info('README.md is already up to date.');
+            }
+
+      - name: Commit and push if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if ! git diff --quiet README.md; then
+            git add README.md
+            git commit -m "chore: sync public open-source PRs"
+            git push
+          fi

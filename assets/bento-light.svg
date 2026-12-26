@@ -1,0 +1,102 @@
+<svg viewBox="0 0 840 392" width="840" height="392" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="洛尘 luoluomo GitHub Profile Header (Light)">
+  <defs>
+    <linearGradient id="heroGradLight" x1="0" y1="0" x2="840" y2="136" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="100%" stop-color="#f1f5f9"/>
+    </linearGradient>
+    <linearGradient id="accentLineLight" x1="0" y1="0" x2="220" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0284c7"/>
+      <stop offset="50%" stop-color="#059669"/>
+      <stop offset="100%" stop-color="#7c3aed"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Row 1: Hero Bento Card -->
+  <rect x="0.5" y="0.5" width="839" height="135" rx="14" fill="url(#heroGradLight)" stroke="#d0d7de"/>
+  <rect x="28" y="1" width="180" height="2" rx="1" fill="url(#accentLineLight)"/>
+
+  <text x="28" y="34" fill="#656d76" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12">~/luoluomo  ·  React / Go / Java  ·  AI Agent</text>
+
+  <!-- Status Pill -->
+  <rect x="626" y="17" width="186" height="26" rx="13" fill="#ffffff" stroke="#d0d7de"/>
+  <circle cx="643" cy="30" r="4" fill="#1a7f37"/>
+  <text x="654" y="34" fill="#1f2328" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5">Open to Opportunities</text>
+
+  <!-- Name & Handle -->
+  <text x="28" y="79" fill="#1f2328" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="28" font-weight="700">洛尘</text>
+  <text x="94" y="79" fill="#656d76" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="20" font-weight="400">/ luoluomo</text>
+
+  <!-- Tagline -->
+  <text x="28" y="111" fill="#424a53" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="14">深耕 React · Go · Java 全栈架构与 AI Agent 工程实践 —— 用代码与开源技术书记录思考。</text>
+
+  <!-- Row 2: 3 Compact Current Status Bento Cards -->
+  <rect x="0.5" y="150.5" width="269" height="62" rx="12" fill="#f6f8fa" stroke="#d0d7de"/>
+  <circle cx="22" cy="170" r="3.5" fill="#0284c7"/>
+  <text x="33" y="174" fill="#1f2328" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600">NOW // 探索 AI</text>
+  <text x="18" y="198" fill="#57606a" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12">深挖 AI Agent 原理与工程落地</text>
+
+  <rect x="285.5" y="150.5" width="269" height="62" rx="12" fill="#f6f8fa" stroke="#d0d7de"/>
+  <circle cx="307" cy="170" r="3.5" fill="#7c3aed"/>
+  <text x="318" y="174" fill="#1f2328" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600">NOW // 筹备技术书</text>
+  <text x="303" y="198" fill="#57606a" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12">打造开源技术书：正文 + 可运行实验</text>
+
+  <rect x="570.5" y="150.5" width="269" height="62" rx="12" fill="#f6f8fa" stroke="#d0d7de"/>
+  <circle cx="592" cy="170" r="3.5" fill="#1a7f37"/>
+  <text x="603" y="174" fill="#1f2328" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600">NOW // 寻求机会</text>
+  <text x="588" y="198" fill="#57606a" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12">期待全栈 / AI 工程方向的新机会</text>
+
+  <!-- Row 3 Left Card: Focus Areas -->
+  <rect x="0.5" y="226.5" width="411" height="165" rx="14" fill="#f6f8fa" stroke="#d0d7de"/>
+  <text x="24" y="254" fill="#656d76" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" letter-spacing="0.8">01 // FOCUS AREAS</text>
+  <line x1="24" y1="266" x2="388" y2="266" stroke="#d8dee4"/>
+
+  <circle cx="30" cy="291" r="4" fill="#0284c7"/>
+  <text x="44" y="295" fill="#1f2328" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="600">React / Web</text>
+  <text x="142" y="295" fill="#57606a" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12.5">TypeScript · 现代前端架构与体验</text>
+
+  <circle cx="30" cy="327" r="4" fill="#059669"/>
+  <text x="44" y="331" fill="#1f2328" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="600">Go / Java</text>
+  <text x="142" y="331" fill="#57606a" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12.5">服务端架构 · 高并发与工程化落地</text>
+
+  <circle cx="30" cy="363" r="4" fill="#7c3aed"/>
+  <text x="44" y="367" fill="#1f2328" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="600">AI Agent</text>
+  <text x="142" y="367" fill="#57606a" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12.5">Context / Harness · AI DevTools</text>
+
+  <!-- Row 3 Right Card: Tech Stack -->
+  <rect x="428.5" y="226.5" width="411" height="165" rx="14" fill="#f6f8fa" stroke="#d0d7de"/>
+  <text x="452" y="254" fill="#656d76" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" letter-spacing="0.8">02 // TECH STACK</text>
+  <line x1="452" y1="266" x2="816" y2="266" stroke="#d8dee4"/>
+
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5">
+    <rect x="452" y="278" width="58" height="26" rx="6" fill="#ffffff" stroke="#d0d7de"/>
+    <text x="481" y="295" text-anchor="middle" fill="#0369a1">React</text>
+    <rect x="518" y="278" width="86" height="26" rx="6" fill="#ffffff" stroke="#d0d7de"/>
+    <text x="561" y="295" text-anchor="middle" fill="#0369a1">TypeScript</text>
+    <rect x="612" y="278" width="50" height="26" rx="6" fill="#ffffff" stroke="#d0d7de"/>
+    <text x="637" y="295" text-anchor="middle" fill="#0369a1">Vite</text>
+    <rect x="670" y="278" width="68" height="26" rx="6" fill="#ffffff" stroke="#d0d7de"/>
+    <text x="704" y="295" text-anchor="middle" fill="#0369a1">Node.js</text>
+
+    <rect x="452" y="314" width="42" height="26" rx="6" fill="#ffffff" stroke="#d0d7de"/>
+    <text x="473" y="331" text-anchor="middle" fill="#047857">Go</text>
+    <rect x="502" y="314" width="50" height="26" rx="6" fill="#ffffff" stroke="#d0d7de"/>
+    <text x="527" y="331" text-anchor="middle" fill="#047857">Java</text>
+    <rect x="560" y="314" width="62" height="26" rx="6" fill="#ffffff" stroke="#d0d7de"/>
+    <text x="591" y="331" text-anchor="middle" fill="#047857">Spring</text>
+    <rect x="630" y="314" width="88" height="26" rx="6" fill="#ffffff" stroke="#d0d7de"/>
+    <text x="674" y="331" text-anchor="middle" fill="#047857">PostgreSQL</text>
+    <rect x="726" y="314" width="54" height="26" rx="6" fill="#ffffff" stroke="#d0d7de"/>
+    <text x="753" y="331" text-anchor="middle" fill="#047857">Redis</text>
+
+    <rect x="452" y="350" width="74" height="26" rx="6" fill="#ffffff" stroke="#d0d7de"/>
+    <text x="489" y="367" text-anchor="middle" fill="#6d28d9">AI Agent</text>
+    <rect x="534" y="350" width="46" height="26" rx="6" fill="#ffffff" stroke="#d0d7de"/>
+    <text x="557" y="367" text-anchor="middle" fill="#6d28d9">MCP</text>
+    <rect x="588" y="350" width="68" height="26" rx="6" fill="#ffffff" stroke="#d0d7de"/>
+    <text x="622" y="367" text-anchor="middle" fill="#6d28d9">Harness</text>
+    <rect x="664" y="350" width="60" height="26" rx="6" fill="#ffffff" stroke="#d0d7de"/>
+    <text x="694" y="367" text-anchor="middle" fill="#424a53">Docker</text>
+    <rect x="732" y="350" width="54" height="26" rx="6" fill="#ffffff" stroke="#d0d7de"/>
+    <text x="759" y="367" text-anchor="middle" fill="#424a53">Linux</text>
+  </g>
+</svg>
