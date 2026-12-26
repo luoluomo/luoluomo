@@ -33,4 +33,4 @@
 - **Email**：[1151148946@qq.com](mailto:1151148946@qq.com)
 - **GitHub**：[@luoluomo](https://github.com/luoluomo)
 
-> 目前正在**探索 AI**、**筹备开源技术书**，同时**开放全栈（React / Go / Java）与 AI 工程方向的工作机会**，欢迎随时邮件交流或合作。
+> 目前正在**探索 AI**、**筹备开源技术书**，同时正在**寻找全栈（React / Go / Java）或 AI 工程方向的工作机会**，欢迎随时邮件联系交流。
