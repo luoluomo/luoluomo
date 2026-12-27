@@ -23,7 +23,7 @@
 | :--- | :---: | :--- | :---: |
 | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | [#1710](https://github.com/DietrichGebert/ponytail/pull/1710) | `feat(bench): ship user-runnable any-model check, verdict schema, and fork workflow (#1036)` | `OPEN` |
 | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | [#1704](https://github.com/DietrichGebert/ponytail/pull/1704) | `feat(antigravity): populate plugin.json metadata and square icon` | `OPEN` |
-| [su37josephxia/wheel-awesome](https://github.com/su37josephxia/wheel-awesome) | [#36](https://github.com/su37josephxia/wheel-awesome/pull/36) | `change text "线面" to “下面”` | `MERGED` |
+| [su37josephxia/wheel-awesome](https://github.com/su37josephxia/wheel-awesome) | [#36](https://github.com/su37josephxia/wheel-awesome/pull/36) | `change text  "线面" to “下面”` | `MERGED` |
 <!-- PR-LIST:END -->
 
 ---
