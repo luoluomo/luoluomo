@@ -21,6 +21,7 @@
 <!-- PR-LIST:START -->
 | 项目 | PR | 内容 | 状态 |
 | :--- | :---: | :--- | :---: |
+| [stablyai/orca](https://github.com/stablyai/orca) | [#98155](https://github.com/stablyai/orca/pull/98155) | `fix(markdown): anchor review note button to active text selection` | `OPEN` |
 | [stablyai/orca](https://github.com/stablyai/orca) | [#91848](https://github.com/stablyai/orca/pull/91848) | `fix(markdown): stop code blocks freezing Orca while accessibility is on` | `MERGED` |
 | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | [#1710](https://github.com/DietrichGebert/ponytail/pull/1710) | `feat(bench): ship user-runnable any-model check, verdict schema, and fork workflow (#1036)` | `OPEN` |
 | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | [#1704](https://github.com/DietrichGebert/ponytail/pull/1704) | `feat(antigravity): populate plugin.json metadata and square icon` | `OPEN` |
